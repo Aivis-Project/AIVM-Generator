@@ -10,32 +10,30 @@
         "release": "git switch release && git merge master && git push origin release && git switch master"
     },
     "engines": {
-        "node": "20.16.0"
+        "node": ">=22.0.0"
     },
     "dependencies": {
         "@ffmpeg/ffmpeg": "^0.12.15",
         "@ffmpeg/util": "^0.12.2",
-        "aivmlib-web": "^1.1.4",
+        "aivmlib-web": "^1.2.0",
         "assert": "^2.1.0",
         "crypto-js": "^4.2.0",
         "floating-vue": "^5.2.2",
         "js-base64": "^3.7.7",
-        "nanoid": "^5.0.7",
+        "nanoid": "^5.1.16",
         "pinia": "^2.2.2",
         "tslib": "^2.7.0",
-        "uuid": "^10.0.0",
+        "uuid": ">=11.0.0",
         "vue": "^3.4.38",
         "vue-router": "^4.4.3",
         "vuedraggable": "^4.1.0",
-        "vuetify": "~3.7.1",
-        "zod": "^3.23.8"
+        "vuetify": "~3.7.1"
     },
     "devDependencies": {
         "@babel/types": "^7.25.4",
         "@iconify/vue": "^4.1.2",
         "@types/crypto-js": "^4.2.2",
-        "@types/node": "20.16.0",
-        "@types/uuid": "^10.0.0",
+        "@types/node": "^22.20.5",
         "@typescript-eslint/eslint-plugin": "^7.18.0",
         "@typescript-eslint/parser": "^7.18.0",
         "@vitejs/plugin-vue": "^5.1.2",
@@ -48,7 +46,7 @@
         "eslint-plugin-vuetify": "^2.4.0",
         "sass": "1.77.6",
         "typescript": "~5.5.4",
-        "vite": "^5.4.2",
+        "vite": "^6.4.4",
         "vite-plugin-vuetify": "^2.0.4",
         "vue-tsc": "^2.0.29"
     },
